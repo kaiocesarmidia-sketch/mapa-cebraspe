@@ -1,0 +1,1997 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAPA de Português do CEBRASPE · Preparação de Português para o TCDF</title>
+<meta name="description" content="Edital do TCDF aberto, prova em 22 de novembro. 7 módulos que ensinam o raciocínio da banca Cebraspe em Língua Portuguesa. Pare de perder ponto no certo ou errado.">
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2170582326755653');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2170582326755653&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --azul-carvao:    #1C2B3A;
+  --azul-profundo:  #0F1C28;
+  --azul-medio:     #2D4A63;
+  --dourado:        #C9963A;
+  --dourado-claro:  #E8B86D;
+  --dourado-escuro: #9A6E22;
+  --pergaminho:     #F4EFE6;
+  --pergaminho-esc: #E8E0D0;
+  --branco:         #FFFFFF;
+  --vermelho-cta:   #C0392B;
+  --vermelho-hover: #A93226;
+  --verde-aprovacao:#2A7A52;
+  --cinza-erudito:  #5C6670;
+  --cinza-claro:    #A8B2BB;
+  --cinza-borda:    rgba(28,43,58,0.1);
+  --serif-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --serif-body:    'Lora', Georgia, serif;
+  --serif-quote:   'EB Garamond', Georgia, serif;
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--pergaminho);
+  color: var(--azul-carvao);
+  font-family: var(--serif-body);
+  font-size: 16px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { text-decoration: none; }
+
+/* UTILITIES */
+.container { max-width: 1100px; margin: 0 auto; padding: 0 40px; }
+.container-narrow { max-width: 780px; margin: 0 auto; padding: 0 40px; }
+.text-center { text-align: center; }
+.tag {
+  font-family: var(--serif-body);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--dourado);
+  display: inline-block;
+  margin-bottom: 14px;
+}
+.tag-dark { color: var(--dourado-claro); }
+.secao-titulo {
+  font-family: var(--serif-display);
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--azul-carvao);
+  margin-bottom: 16px;
+}
+.secao-titulo em { font-style: italic; color: var(--dourado); }
+.secao-desc {
+  font-family: var(--serif-body);
+  font-size: 1.05rem;
+  color: var(--cinza-erudito);
+  line-height: 1.8;
+  max-width: 640px;
+}
+.divisor-dourado { width: 60px; height: 2px; background: var(--dourado); margin: 24px 0; }
+.divisor-dourado-center { width: 60px; height: 2px; background: var(--dourado); margin: 24px auto; }
+
+/* CTA BUTTON */
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--vermelho-cta);
+  color: var(--branco);
+  font-family: var(--serif-body);
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  padding: 20px 48px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  line-height: 1.2;
+  text-align: center;
+}
+.cta-btn:hover {
+  background: var(--vermelho-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(192,57,43,0.3);
+}
+.cta-btn-large {
+  font-size: 1.15rem;
+  padding: 24px 56px;
+}
+.cta-sub {
+  font-family: var(--serif-body);
+  font-size: 0.82rem;
+  color: var(--cinza-claro);
+  margin-top: 14px;
+}
+.cta-sub-dark { color: var(--cinza-claro); }
+.cta-sub-light { color: var(--cinza-erudito); }
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: rgba(15,28,40,0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(201,150,58,0.15);
+  padding: 12px 0;
+  transition: all 0.3s ease;
+}
+.navbar-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.navbar-cta {
+  background: var(--vermelho-cta);
+  color: var(--branco);
+  font-family: var(--serif-body);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 10px 24px;
+  letter-spacing: 0.06em;
+  transition: background 0.2s;
+}
+.navbar-cta:hover { background: var(--vermelho-hover); }
+
+/* 01 HERO */
+.hero {
+  background: var(--azul-profundo);
+  padding: 160px 0 110px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(201,150,58,0.05) 1.2px, transparent 1.2px);
+  background-size: 26px 26px;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--dourado-escuro), var(--dourado), var(--dourado-claro), var(--dourado));
+}
+.hero-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 720px;
+  height: 720px;
+  background: radial-gradient(circle, rgba(201,150,58,0.10) 0%, rgba(201,150,58,0) 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 820px;
+  margin: 0 auto;
+  text-align: center;
+}
+.hero-emblema {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+.hero-tag {
+  font-family: var(--serif-body);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--dourado);
+  border: 1px solid rgba(201,150,58,0.3);
+  display: inline-block;
+  padding: 8px 22px;
+  margin-bottom: 32px;
+}
+.hero-titulo {
+  font-family: var(--serif-display);
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  font-weight: 900;
+  color: var(--branco);
+  line-height: 1.1;
+  margin-bottom: 24px;
+  letter-spacing: -0.5px;
+}
+.hero-titulo em { font-style: italic; color: var(--dourado); }
+.hero-divisor {
+  width: 80px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--dourado), transparent);
+  margin: 0 auto 28px;
+}
+.hero-sub {
+  font-family: var(--serif-body);
+  font-size: 1.12rem;
+  color: var(--cinza-claro);
+  line-height: 1.8;
+  margin: 0 auto 34px;
+  max-width: 660px;
+}
+.hero-sub strong { color: var(--branco); }
+.hero-bullets {
+  list-style: none;
+  max-width: 620px;
+  margin: 0 auto 40px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.hero-bullets li {
+  position: relative;
+  padding-left: 34px;
+  font-family: var(--serif-body);
+  font-size: 1rem;
+  color: var(--cinza-claro);
+  line-height: 1.6;
+}
+.hero-bullets li strong { color: var(--branco); font-weight: 600; }
+.hero-bullets li::before {
+  content: '\2713';
+  position: absolute;
+  left: 4px;
+  top: 0;
+  color: var(--dourado);
+  font-weight: 900;
+  font-size: 1rem;
+}
+.hero-cta-bloco {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+.hero-preco-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 28px;
+  border: 1px solid rgba(201,150,58,0.2);
+  background: rgba(201,150,58,0.04);
+  margin-top: 8px;
+}
+.hero-preco-valor {
+  font-family: var(--serif-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--dourado);
+  line-height: 1;
+}
+.hero-preco-divisor {
+  width: 1px;
+  height: 28px;
+  background: rgba(201,150,58,0.3);
+}
+.hero-preco-detalhe {
+  font-family: var(--serif-body);
+  font-size: 0.82rem;
+  color: var(--cinza-claro);
+  text-align: left;
+  line-height: 1.5;
+}
+.hero-assinatura {
+  margin-top: 40px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(201,150,58,0.12);
+  font-family: var(--serif-quote);
+  font-style: italic;
+  font-size: 0.95rem;
+  color: var(--cinza-claro);
+}
+.hero-assinatura strong {
+  color: var(--dourado-claro);
+  font-weight: 600;
+  font-style: normal;
+}
+
+/* 02 BARRA DE PROVA SOCIAL */
+.barra-social {
+  background: var(--azul-carvao);
+  border-bottom: 1px solid rgba(201,150,58,0.12);
+  padding: 28px 0;
+}
+.barra-social-grid {
+  display: flex;
+  justify-content: center;
+  gap: 56px;
+  flex-wrap: wrap;
+}
+.barra-item { text-align: center; }
+.barra-valor {
+  font-family: var(--serif-display);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--dourado);
+  line-height: 1;
+}
+.barra-rotulo {
+  font-family: var(--serif-body);
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--cinza-claro);
+  margin-top: 4px;
+}
+
+/* 03 PROBLEMA */
+.sec-problema {
+  background: var(--pergaminho);
+  padding: 100px 0;
+}
+.problema-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  margin-top: 48px;
+}
+.problema-card {
+  background: var(--branco);
+  border: 1px solid var(--cinza-borda);
+  padding: 36px;
+  border-top: 3px solid var(--vermelho-cta);
+  position: relative;
+}
+.problema-card-num {
+  font-family: var(--serif-display);
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: var(--vermelho-cta);
+  opacity: 0.12;
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  line-height: 1;
+}
+.problema-card-titulo {
+  font-family: var(--serif-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--azul-carvao);
+  margin-bottom: 12px;
+}
+.problema-card-texto {
+  font-family: var(--serif-body);
+  font-size: 0.92rem;
+  color: var(--cinza-erudito);
+  line-height: 1.7;
+}
+.problema-citacao {
+  font-family: var(--serif-quote);
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--cinza-erudito);
+  border-left: 2px solid var(--vermelho-cta);
+  padding-left: 16px;
+  margin-top: 12px;
+  line-height: 1.6;
+}
+
+/* 04 REFRAME */
+.sec-reframe {
+  background: var(--azul-profundo);
+  padding: 100px 0;
+  position: relative;
+  overflow: hidden;
+}
+.sec-reframe::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(201,150,58,0.04) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+.reframe-content {
+  position: relative;
+  z-index: 1;
+  max-width: 740px;
+  margin: 0 auto;
+  text-align: center;
+}
+.reframe-titulo {
+  font-family: var(--serif-display);
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 700;
+  color: var(--branco);
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+.reframe-titulo em { font-style: italic; color: var(--dourado); }
+.reframe-texto {
+  font-family: var(--serif-body);
+  font-size: 1.08rem;
+  color: var(--cinza-claro);
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+.reframe-texto strong { color: var(--branco); }
+.reframe-destaque {
+  background: rgba(201,150,58,0.08);
+  border: 1px solid rgba(201,150,58,0.2);
+  border-left: 4px solid var(--dourado);
+  padding: 28px 32px;
+  margin: 40px 0;
+  text-align: left;
+}
+.reframe-destaque-texto {
+  font-family: var(--serif-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--branco);
+  line-height: 1.5;
+}
+.reframe-destaque-texto em { color: var(--dourado-claro); font-style: italic; }
+
+/* 05 ANTES / DEPOIS */
+.sec-transformacao {
+  background: var(--pergaminho-esc);
+  padding: 100px 0;
+}
+.transf-grid {
+  display: grid;
+  grid-template-columns: 1fr 60px 1fr;
+  gap: 0;
+  margin-top: 48px;
+  align-items: stretch;
+}
+.transf-col {
+  padding: 40px;
+}
+.transf-antes {
+  background: var(--azul-carvao);
+  border: 1px solid rgba(255,255,255,0.06);
+}
+.transf-depois {
+  background: var(--branco);
+  border: 1px solid var(--cinza-borda);
+}
+.transf-seta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--dourado);
+  color: var(--azul-profundo);
+  font-family: var(--serif-display);
+  font-size: 1.6rem;
+  font-weight: 900;
+}
+.transf-label {
+  font-size: 0.65rem;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+}
+.transf-antes .transf-label { color: var(--vermelho-cta); border-bottom: 1px solid rgba(255,255,255,0.06); }
+.transf-depois .transf-label { color: var(--verde-aprovacao); border-bottom: 1px solid var(--cinza-borda); }
+.transf-item {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+  align-items: flex-start;
+}
+.transf-item:last-child { margin-bottom: 0; }
+.transf-icon {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.82rem;
+  font-weight: 900;
+  margin-top: 2px;
+}
+.transf-antes .transf-icon { color: var(--vermelho-cta); }
+.transf-depois .transf-icon { color: var(--verde-aprovacao); }
+.transf-antes .transf-texto {
+  font-family: var(--serif-body);
+  font-size: 0.92rem;
+  color: var(--cinza-claro);
+  line-height: 1.6;
+}
+.transf-depois .transf-texto {
+  font-family: var(--serif-body);
+  font-size: 0.92rem;
+  color: var(--cinza-erudito);
+  line-height: 1.6;
+}
+
+/* 06 MECANISMO */
+.sec-mecanismo {
+  background: var(--pergaminho);
+  padding: 100px 0;
+}
+.mecanismo-intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 64px;
+  align-items: center;
+}
+.mecanismo-mockup {
+  background: var(--azul-profundo);
+  padding: 48px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(201,150,58,0.15);
+}
+.mecanismo-mockup::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(201,150,58,0.06) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+.comparativo-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  margin-top: 48px;
+}
+.comparativo-col {
+  padding: 36px;
+}
+.comparativo-cursao {
+  background: var(--azul-carvao);
+  border: 1px solid rgba(255,255,255,0.04);
+}
+.comparativo-mapa {
+  background: var(--branco);
+  border: 1px solid var(--cinza-borda);
+  border-left: 3px solid var(--dourado);
+}
+.comparativo-header {
+  font-family: var(--serif-display);
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+}
+.comparativo-cursao .comparativo-header {
+  color: var(--cinza-claro);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.comparativo-mapa .comparativo-header {
+  color: var(--dourado-escuro);
+  border-bottom: 1px solid var(--cinza-borda);
+}
+.comparativo-item {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+  align-items: flex-start;
+}
+.comparativo-item:last-child { margin-bottom: 0; }
+.comparativo-cursao .comparativo-texto {
+  font-family: var(--serif-body);
+  font-size: 0.88rem;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.5;
+  text-decoration: line-through;
+  text-decoration-color: var(--vermelho-cta);
+}
+.comparativo-mapa .comparativo-texto {
+  font-family: var(--serif-body);
+  font-size: 0.88rem;
+  color: var(--azul-carvao);
+  line-height: 1.5;
+}
+.comparativo-icon { flex-shrink: 0; font-size: 0.82rem; margin-top: 2px; }
+.comparativo-cursao .comparativo-icon { color: var(--vermelho-cta); }
+.comparativo-mapa .comparativo-icon { color: var(--verde-aprovacao); }
+
+/* 07 MODULOS */
+.sec-modulos {
+  background: var(--azul-carvao);
+  padding: 100px 0;
+  position: relative;
+}
+.sec-modulos::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(0deg, transparent, transparent 59px, rgba(201,150,58,0.03) 59px, rgba(201,150,58,0.03) 60px),
+    repeating-linear-gradient(90deg, transparent, transparent 59px, rgba(201,150,58,0.03) 59px, rgba(201,150,58,0.03) 60px);
+}
+.modulos-lista {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 48px;
+}
+.modulo-card {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 0;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(201,150,58,0.1);
+  overflow: hidden;
+  transition: border-color 0.3s ease;
+}
+.modulo-card:hover { border-color: rgba(201,150,58,0.3); }
+.modulo-num-col {
+  background: rgba(201,150,58,0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 0;
+  border-right: 1px solid rgba(201,150,58,0.1);
+}
+.modulo-num {
+  font-family: var(--serif-display);
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: var(--dourado);
+  line-height: 1;
+}
+.modulo-num-label {
+  font-size: 0.55rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--cinza-claro);
+  margin-top: 2px;
+}
+.modulo-content {
+  padding: 28px 32px;
+}
+.modulo-titulo {
+  font-family: var(--serif-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--branco);
+  margin-bottom: 6px;
+}
+.modulo-subtitulo {
+  font-family: var(--serif-body);
+  font-size: 0.95rem;
+  color: var(--dourado-claro);
+  font-style: italic;
+  margin-bottom: 10px;
+}
+.modulo-desc {
+  font-family: var(--serif-body);
+  font-size: 0.88rem;
+  color: var(--cinza-claro);
+  line-height: 1.7;
+}
+.modulo-destaque {
+  display: inline-block;
+  margin-top: 10px;
+  font-family: var(--serif-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--dourado);
+  background: rgba(201,150,58,0.08);
+  border: 1px solid rgba(201,150,58,0.2);
+  padding: 4px 12px;
+}
+.modulo-bonus {
+  border-color: var(--dourado);
+  background: rgba(201,150,58,0.05);
+}
+.modulo-bonus .modulo-num-col {
+  background: rgba(201,150,58,0.12);
+}
+
+/* 08 DEPOIMENTOS */
+.sec-depoimentos {
+  background: var(--pergaminho);
+  padding: 100px 0;
+}
+.depoimentos-grid {
+  column-count: 3;
+  column-gap: 24px;
+  margin-top: 48px;
+}
+.depoimento-card {
+  background: var(--branco);
+  border: 1px solid var(--cinza-borda);
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(15,28,40,0.08);
+  margin-bottom: 24px;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  display: inline-block;
+  width: 100%;
+}
+.depoimento-img-wrap {
+  position: relative;
+  overflow: hidden;
+  background: #f0e8d6;
+  line-height: 0;
+}
+.depoimento-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.depoimento-blur-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding-top: 8.5%;
+  z-index: 2;
+  backdrop-filter: blur(22px) saturate(120%);
+  -webkit-backdrop-filter: blur(22px) saturate(120%);
+  background: rgba(244, 239, 230, 0.08);
+  border-bottom: 1px solid rgba(255,255,255,0.25);
+  pointer-events: none;
+}
+.depoimento-blur-top::after {
+  content: 'DADOS PROTEGIDOS';
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: var(--serif-body);
+  font-size: 0.52rem;
+  letter-spacing: 0.25em;
+  color: rgba(60,60,60,0.55);
+  text-transform: uppercase;
+}
+.depoimento-footer {
+  padding: 16px 20px;
+  border-top: 2px solid var(--dourado);
+}
+.depoimento-contexto {
+  font-family: var(--serif-body);
+  font-size: 0.78rem;
+  color: var(--cinza-erudito);
+  font-style: italic;
+  line-height: 1.5;
+}
+.depoimento-resultado {
+  font-family: var(--serif-display);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--verde-aprovacao);
+  margin-top: 4px;
+}
+
+/* 09 PROFESSORA */
+.sec-professora {
+  background: var(--azul-profundo);
+  padding: 100px 0;
+  position: relative;
+  overflow: hidden;
+}
+.sec-professora::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(201,150,58,0.04) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.professora-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 56px;
+  align-items: center;
+}
+.professora-foto {
+  position: relative;
+}
+.professora-foto-img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  object-position: center top;
+  border: 1px solid rgba(201,150,58,0.2);
+}
+.professora-foto-borda {
+  position: absolute;
+  top: -8px;
+  left: -8px;
+  right: 8px;
+  bottom: 8px;
+  border: 1px solid rgba(201,150,58,0.25);
+  pointer-events: none;
+}
+.professora-nome {
+  font-family: var(--serif-display);
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--branco);
+  margin-bottom: 6px;
+}
+.professora-titulo {
+  font-family: var(--serif-body);
+  font-size: 0.95rem;
+  color: var(--dourado-claro);
+  font-style: italic;
+  margin-bottom: 24px;
+}
+.professora-texto {
+  font-family: var(--serif-body);
+  font-size: 0.95rem;
+  color: var(--cinza-claro);
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+.professora-texto strong { color: var(--branco); }
+.professora-stats {
+  display: flex;
+  gap: 32px;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(201,150,58,0.15);
+}
+.prof-stat-valor {
+  font-family: var(--serif-display);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--dourado);
+  line-height: 1;
+}
+.prof-stat-label {
+  font-family: var(--serif-body);
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--cinza-claro);
+  margin-top: 4px;
+}
+
+/* 10 OFERTA */
+.sec-oferta {
+  background: var(--pergaminho-esc);
+  padding: 100px 0;
+}
+.oferta-box {
+  max-width: 700px;
+  margin: 0 auto;
+  background: var(--branco);
+  border: 2px solid var(--dourado);
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(15,28,40,0.12);
+}
+.oferta-header {
+  background: var(--azul-profundo);
+  padding: 32px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.oferta-header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(201,150,58,0.06) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+.oferta-header-titulo {
+  position: relative;
+  z-index: 1;
+  font-family: var(--serif-display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--branco);
+}
+.oferta-header-titulo em { color: var(--dourado-claro); font-style: italic; }
+.oferta-header-sub {
+  position: relative;
+  z-index: 1;
+  font-family: var(--serif-body);
+  font-size: 0.8rem;
+  color: var(--cinza-claro);
+  margin-top: 8px;
+  letter-spacing: 0.05em;
+}
+.oferta-body {
+  padding: 48px 40px;
+  text-align: center;
+}
+.oferta-inclui {
+  text-align: left;
+  margin-bottom: 40px;
+}
+.oferta-inclui-titulo {
+  font-family: var(--serif-display);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--azul-carvao);
+  margin-bottom: 16px;
+  text-align: center;
+}
+.oferta-item {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin-bottom: 10px;
+  font-family: var(--serif-body);
+  font-size: 0.92rem;
+  color: var(--cinza-erudito);
+  line-height: 1.5;
+}
+.oferta-check {
+  color: var(--verde-aprovacao);
+  font-weight: 900;
+  font-size: 0.88rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.oferta-preco-area {
+  border-top: 1px solid var(--cinza-borda);
+  padding-top: 32px;
+  margin-bottom: 28px;
+}
+.oferta-de {
+  font-family: var(--serif-body);
+  font-size: 0.9rem;
+  color: var(--cinza-claro);
+  text-decoration: line-through;
+  margin-bottom: 4px;
+}
+.oferta-por-label {
+  font-family: var(--serif-body);
+  font-size: 0.82rem;
+  color: var(--cinza-erudito);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+.oferta-preco {
+  font-family: var(--serif-display);
+  font-size: 3.2rem;
+  font-weight: 900;
+  color: var(--azul-carvao);
+  line-height: 1;
+  margin: 8px 0;
+}
+.oferta-preco span { font-size: 1.4rem; vertical-align: top; }
+.oferta-parcelas {
+  font-family: var(--serif-body);
+  font-size: 0.88rem;
+  color: var(--cinza-erudito);
+  margin-bottom: 4px;
+}
+.oferta-pagamento-unico {
+  font-family: var(--serif-body);
+  font-size: 0.75rem;
+  color: var(--cinza-claro);
+  letter-spacing: 0.1em;
+}
+
+/* 10.5 SUPORTE */
+.sec-suporte {
+  background: var(--pergaminho);
+  padding: 90px 0;
+}
+.suporte-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 44px;
+}
+.suporte-card {
+  background: var(--branco);
+  border: 1px solid var(--cinza-borda);
+  border-top: 3px solid var(--verde-aprovacao);
+  padding: 32px;
+}
+.suporte-card-icone {
+  font-family: var(--serif-display);
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: var(--verde-aprovacao);
+  line-height: 1;
+  margin-bottom: 14px;
+}
+.suporte-card-titulo {
+  font-family: var(--serif-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--azul-carvao);
+  margin-bottom: 10px;
+}
+.suporte-card-texto {
+  font-family: var(--serif-body);
+  font-size: 0.92rem;
+  color: var(--cinza-erudito);
+  line-height: 1.7;
+}
+
+/* 11 GARANTIA */
+.sec-garantia {
+  background: var(--pergaminho);
+  padding: 80px 0;
+}
+.garantia-box {
+  max-width: 700px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 32px;
+  align-items: center;
+  background: var(--branco);
+  border: 1px solid var(--cinza-borda);
+  padding: 40px;
+  border-left: 4px solid var(--verde-aprovacao);
+}
+.garantia-selo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.garantia-num {
+  font-family: var(--serif-display);
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: var(--verde-aprovacao);
+  line-height: 1;
+}
+.garantia-dias {
+  font-family: var(--serif-body);
+  font-size: 0.72rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--verde-aprovacao);
+  font-weight: 600;
+}
+.garantia-titulo {
+  font-family: var(--serif-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--azul-carvao);
+  margin-bottom: 12px;
+}
+.garantia-texto {
+  font-family: var(--serif-body);
+  font-size: 0.92rem;
+  color: var(--cinza-erudito);
+  line-height: 1.8;
+}
+
+/* 12 FAQ */
+.sec-faq {
+  background: var(--pergaminho-esc);
+  padding: 100px 0;
+}
+.faq-lista {
+  max-width: 740px;
+  margin: 48px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.faq-item {
+  background: var(--branco);
+  border: 1px solid var(--cinza-borda);
+  overflow: hidden;
+}
+.faq-pergunta {
+  padding: 20px 28px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+.faq-pergunta-texto {
+  font-family: var(--serif-display);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--azul-carvao);
+  line-height: 1.4;
+}
+.faq-toggle {
+  font-family: var(--serif-display);
+  font-size: 1.2rem;
+  color: var(--dourado);
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+.faq-resposta {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+}
+.faq-resposta-inner {
+  padding: 0 28px 24px;
+  font-family: var(--serif-body);
+  font-size: 0.92rem;
+  color: var(--cinza-erudito);
+  line-height: 1.8;
+  border-top: 1px solid var(--cinza-borda);
+  padding-top: 20px;
+}
+.faq-item.aberto .faq-resposta { max-height: 500px; }
+.faq-item.aberto .faq-toggle { transform: rotate(45deg); }
+
+/* 13 CTA FINAL */
+.sec-cta-final {
+  background: var(--azul-profundo);
+  padding: 100px 0;
+  position: relative;
+  overflow: hidden;
+}
+.sec-cta-final::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(201,150,58,0.05) 1.2px, transparent 1.2px);
+  background-size: 26px 26px;
+}
+.cta-final-content {
+  position: relative;
+  z-index: 1;
+  max-width: 680px;
+  margin: 0 auto;
+  text-align: center;
+}
+.cta-final-titulo {
+  font-family: var(--serif-display);
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 700;
+  color: var(--branco);
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+.cta-final-titulo em { font-style: italic; color: var(--dourado); }
+.cta-final-sub {
+  font-family: var(--serif-body);
+  font-size: 1.05rem;
+  color: var(--cinza-claro);
+  line-height: 1.7;
+  margin-bottom: 36px;
+}
+.cta-final-preco {
+  font-family: var(--serif-display);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--dourado);
+  margin-bottom: 8px;
+}
+.cta-final-detalhe {
+  font-family: var(--serif-body);
+  font-size: 0.85rem;
+  color: var(--cinza-claro);
+  margin-bottom: 28px;
+}
+
+/* FOOTER */
+.footer {
+  background: var(--azul-carvao);
+  padding: 40px 0;
+  text-align: center;
+  border-top: 1px solid rgba(201,150,58,0.1);
+}
+.footer-texto {
+  font-family: var(--serif-body);
+  font-size: 0.78rem;
+  color: var(--cinza-claro);
+  line-height: 1.8;
+}
+.footer-aviso {
+  font-family: var(--serif-body);
+  font-size: 0.68rem;
+  color: rgba(168,178,187,0.5);
+  margin-top: 16px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+/* RESPONSIVO */
+@media (max-width: 1024px) {
+  .depoimentos-grid { column-count: 2; }
+}
+@media (max-width: 900px) {
+  .container, .container-narrow { padding: 0 24px; }
+  .hero { padding: 130px 0 70px; }
+  .hero-glow { width: 480px; height: 480px; }
+  .hero-bullets { max-width: 100%; }
+  .hero-preco-inline { flex-direction: column; gap: 8px; padding: 14px 20px; }
+  .hero-preco-divisor { display: none; }
+  .hero-preco-detalhe { text-align: center; }
+  .depoimentos-grid { column-count: 1; }
+  .barra-social-grid { gap: 24px; }
+  .problema-grid { grid-template-columns: 1fr; }
+  .transf-grid { grid-template-columns: 1fr; }
+  .transf-seta { height: 50px; font-size: 1.2rem; }
+  .mecanismo-intro { grid-template-columns: 1fr; }
+  .comparativo-grid { grid-template-columns: 1fr; }
+  .professora-grid { grid-template-columns: 1fr; }
+  .professora-foto-borda { display: none; }
+  .suporte-grid { grid-template-columns: 1fr; }
+  .garantia-box { grid-template-columns: 1fr; text-align: center; }
+  .garantia-selo { margin-bottom: 16px; }
+  .oferta-body { padding: 32px 24px; }
+  .navbar-inner { padding: 0 20px; }
+  .professora-stats { flex-wrap: wrap; gap: 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR FIXA -->
+<nav class="navbar">
+  <div class="navbar-inner">
+    <svg viewBox="0 0 180 40" width="140" xmlns="http://www.w3.org/2000/svg">
+      <g opacity="0.2" fill="#FFF"><circle cx="6" cy="6" r="1.5"/><circle cx="14" cy="6" r="1.5"/><circle cx="22" cy="6" r="1.5"/><circle cx="30" cy="6" r="1.5"/><circle cx="6" cy="14" r="1.5"/><circle cx="14" cy="14" r="1.5"/><circle cx="22" cy="14" r="1.5"/><circle cx="30" cy="14" r="1.5"/><circle cx="6" cy="22" r="1.5"/><circle cx="14" cy="22" r="1.5"/><circle cx="22" cy="22" r="1.5"/><circle cx="30" cy="22" r="1.5"/><circle cx="6" cy="30" r="1.5"/><circle cx="14" cy="30" r="1.5"/><circle cx="22" cy="30" r="1.5"/><circle cx="30" cy="30" r="1.5"/></g>
+      <polyline points="6,30 14,22 22,14 30,6" stroke="#C9963A" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <circle cx="6" cy="30" r="2.5" fill="#C9963A"/><circle cx="30" cy="6" r="3" fill="#C9963A"/>
+      <text x="40" y="24" font-family="Georgia,serif" font-size="20" font-weight="900" fill="#FFFFFF" letter-spacing="1.5">MAPA</text>
+      <text x="40" y="34" font-family="Georgia,serif" font-size="5.5" fill="#A8B2BB" letter-spacing="2">PORTUGUES DO CEBRASPE</text>
+    </svg>
+    <a href="https://profclaudiakoz.com.br/launch-checkout/6838/personal-data" class="navbar-cta checkout-link">Matricular</a>
+  </div>
+</nav>
+
+<!-- 01 HERO -->
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-emblema">
+        <svg viewBox="0 0 80 80" width="64" xmlns="http://www.w3.org/2000/svg">
+          <g opacity="0.18" fill="#C9963A">
+            <circle cx="10" cy="10" r="2"/><circle cx="25" cy="10" r="2"/><circle cx="40" cy="10" r="2"/><circle cx="55" cy="10" r="2"/><circle cx="70" cy="10" r="2"/>
+            <circle cx="10" cy="25" r="2"/><circle cx="25" cy="25" r="2"/><circle cx="40" cy="25" r="2"/><circle cx="55" cy="25" r="2"/><circle cx="70" cy="25" r="2"/>
+            <circle cx="10" cy="40" r="2"/><circle cx="25" cy="40" r="2"/><circle cx="40" cy="40" r="2"/><circle cx="55" cy="40" r="2"/><circle cx="70" cy="40" r="2"/>
+            <circle cx="10" cy="55" r="2"/><circle cx="25" cy="55" r="2"/><circle cx="40" cy="55" r="2"/><circle cx="55" cy="55" r="2"/><circle cx="70" cy="55" r="2"/>
+            <circle cx="10" cy="70" r="2"/><circle cx="25" cy="70" r="2"/><circle cx="40" cy="70" r="2"/><circle cx="55" cy="70" r="2"/><circle cx="70" cy="70" r="2"/>
+          </g>
+          <polyline points="10,70 25,55 40,40 55,25 70,10" stroke="#C9963A" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="10" cy="70" r="4" fill="#C9963A"/>
+          <circle cx="70" cy="10" r="5" fill="#C9963A"/>
+          <circle cx="70" cy="10" r="9" fill="none" stroke="#C9963A" stroke-width="1" opacity="0.4"/>
+        </svg>
+      </div>
+      <div class="hero-tag">Edital do TCDF aberto &middot; Prova em 22 de novembro</div>
+      <h1 class="hero-titulo">
+        Estudar mais gramática<br>
+        <em>não te aprova</em> no Cebraspe.
+      </h1>
+      <div class="hero-divisor"></div>
+      <p class="hero-sub">
+        O que separa quem passa de quem repete o edital é enxergar a lógica com que a banca decide cada item certo ou errado. Essa lógica tem <strong>padrão</strong>. E padrão se aprende.
+      </p>
+      <ul class="hero-bullets">
+        <li>A prova do TCDF cai em <strong>22 de novembro</strong>, e Português pesa nos três blocos da objetiva, tudo na base do certo ou errado.</li>
+        <li>Com o raciocínio da banca destravado, você deixa de <strong>perder ponto em questão que sabia responder</strong>.</li>
+        <li>Sete padrões se repetem em toda prova Cebraspe, e quem reconhece o padrão <strong>marca com segurança</strong> em vez de chutar.</li>
+      </ul>
+      <div class="hero-cta-bloco">
+        <a href="https://profclaudiakoz.com.br/launch-checkout/6838/personal-data" class="cta-btn cta-btn-large checkout-link">QUERO DESTRAVAR O PORTUGUÊS</a>
+        <div class="hero-preco-inline">
+          <div class="hero-preco-valor">R$ 187</div>
+          <div class="hero-preco-divisor"></div>
+          <div class="hero-preco-detalhe">no PIX &middot; ou 3x de R$ 68,70<br>Garantia incondicional de 7 dias</div>
+        </div>
+      </div>
+      <div class="hero-assinatura">
+        Com <strong>Prof. Cláudia Kozlowski</strong> &middot; Auditora Fiscal &middot; +20 anos ensinando Português para concursos
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 BARRA DE PROVA SOCIAL -->
+<div class="barra-social">
+  <div class="container">
+    <div class="barra-social-grid">
+      <div class="barra-item">
+        <div class="barra-valor">7</div>
+        <div class="barra-rotulo">Módulos focados</div>
+      </div>
+      <div class="barra-item">
+        <div class="barra-valor">12/15</div>
+        <div class="barra-rotulo">Questões certas (aluna real)</div>
+      </div>
+      <div class="barra-item">
+        <div class="barra-valor">22 NOV</div>
+        <div class="barra-rotulo">Data da prova TCDF</div>
+      </div>
+      <div class="barra-item">
+        <div class="barra-valor">100%</div>
+        <div class="barra-rotulo">Foco na banca Cebraspe</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 03 PROBLEMA / DOR -->
+<section class="sec-problema">
+  <div class="container">
+    <div class="tag">O ponto que decide a sua vaga</div>
+    <h2 class="secao-titulo">O ponto que some meio a meio<br>até virar a sua <em>reprovação</em></h2>
+    <div class="divisor-dourado"></div>
+
+    <div class="problema-grid">
+      <div class="problema-card">
+        <div class="problema-card-num">01</div>
+        <div class="problema-card-titulo">Português puxa a sua nota pra baixo</div>
+        <div class="problema-card-texto">Você acerta as matérias técnicas, vai bem em Direito, Informática e Raciocínio Lógico, mas perde pontos preciosos em Língua Portuguesa e vê a classificação despencar por causa deles.</div>
+        <div class="problema-citacao">&ldquo;Estou bem em RLM e informática, mas o português me mata.&rdquo;</div>
+      </div>
+      <div class="problema-card">
+        <div class="problema-card-num">02</div>
+        <div class="problema-card-titulo">Estuda mais e continua no mesmo lugar</div>
+        <div class="problema-card-texto">Você já fez centenas de questões, assistiu horas de gramática, decorou regra e tabela. Na hora da prova Cebraspe, continua caindo nas mesmas armadilhas de sempre.</div>
+        <div class="problema-citacao">&ldquo;Já fiz 2.000 questões de português e continua do mesmo jeito.&rdquo;</div>
+      </div>
+      <div class="problema-card">
+        <div class="problema-card-num">03</div>
+        <div class="problema-card-titulo">Marca com medo e deixa em branco</div>
+        <div class="problema-card-texto">O certo ou errado com ponto negativo trava a sua mão. Você lê a assertiva, desconfia de tudo e deixa em branco pra não arriscar. Quando o gabarito sai, ela estava certa.</div>
+        <div class="problema-citacao">&ldquo;Deixei em branco com medo de perder ponto.&rdquo;</div>
+      </div>
+      <div class="problema-card">
+        <div class="problema-card-num">04</div>
+        <div class="problema-card-titulo">Acerta sem saber por quê</div>
+        <div class="problema-card-texto">Muitas vezes você marca no feeling e acerta, sem entender o que a banca estava testando. E quando erra, não consegue identificar onde foi que escorregou.</div>
+        <div class="problema-citacao">&ldquo;Confesso que muitas vezes eu acertava sem saber exatamente o porquê.&rdquo;</div>
+      </div>
+    </div>
+
+    <div style="text-align:center; margin-top:56px;">
+      <p style="font-family:var(--serif-body); font-size:1.05rem; color:var(--cinza-erudito); max-width:620px; margin:0 auto 24px; line-height:1.8;">
+        Se você se reconheceu em pelo menos um desses cenários, o ponto não está na sua capacidade. Está no <strong style="color:var(--azul-carvao);">método que te venderam como preparação para a banca</strong>.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- 04 REFRAME / A VIRADA -->
+<section class="sec-reframe">
+  <div class="container">
+    <div class="reframe-content">
+      <div class="tag tag-dark">A verdade que ninguém te contou</div>
+      <h2 class="reframe-titulo">
+        Você não erra português no Cebraspe<br>por falta de <em>gramática.</em>
+      </h2>
+      <div class="divisor-dourado-center"></div>
+      <p class="reframe-texto">
+        Erra porque <strong>ninguém te ensinou como a banca pensa.</strong>
+      </p>
+      <p class="reframe-texto">
+        O Cebraspe não testa se você sabe a regra gramatical. Testa se você percebe <strong>onde a regra foi violada de forma sutil</strong> dentro de uma assertiva de certo ou errado.
+      </p>
+      <p class="reframe-texto">
+        A ironia é essa: quanto mais gramática isolada você estuda, mais confiante fica, e <strong>mais cai nas pegadinhas</strong>, porque a banca explora exatamente esse excesso de confiança em regra memorizada sem contexto.
+      </p>
+
+      <div class="reframe-destaque">
+        <div class="reframe-destaque-texto">
+          Estudar mais do mesmo jeito não muda a sua nota em Língua Portuguesa. Quem para de empilhar regra e passa a treinar <em>o raciocínio da banca</em> muda de patamar em semanas, sem estudar mais horas e sem fazer mais questões.
+        </div>
+      </div>
+
+      <a href="https://profclaudiakoz.com.br/launch-checkout/6838/personal-data" class="cta-btn checkout-link">QUERO TREINAR DO JEITO QUE O CEBRASPE COBRA</a>
+      <div class="cta-sub cta-sub-dark">7 módulos &middot; Acesso imediato &middot; Garantia de 7 dias</div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 ANTES / DEPOIS -->
+<section class="sec-transformacao">
+  <div class="container">
+    <div class="text-center">
+      <div class="tag">A transformação</div>
+      <h2 class="secao-titulo">O que muda quando você aprende<br>o <em>raciocínio da banca</em></h2>
+      <div class="divisor-dourado-center"></div>
+    </div>
+
+    <div class="transf-grid">
+      <div class="transf-col transf-antes">
+        <div class="transf-label">Antes do MAPA</div>
+        <div class="transf-item"><div class="transf-icon">&times;</div><div class="transf-texto">Estuda gramática genérica para todas as bancas</div></div>
+        <div class="transf-item"><div class="transf-icon">&times;</div><div class="transf-texto">Decora regra e tabela que esquece na prova</div></div>
+        <div class="transf-item"><div class="transf-icon">&times;</div><div class="transf-texto">Erra questão que parecia saber responder</div></div>
+        <div class="transf-item"><div class="transf-icon">&times;</div><div class="transf-texto">Marca certo ou errado no chute, sem segurança</div></div>
+        <div class="transf-item"><div class="transf-icon">&times;</div><div class="transf-texto">Perde ponto que custa a classificação final</div></div>
+      </div>
+      <div class="transf-seta">&rarr;</div>
+      <div class="transf-col transf-depois">
+        <div class="transf-label">Depois do MAPA</div>
+        <div class="transf-item"><div class="transf-icon">&#10003;</div><div class="transf-texto">Estuda exatamente o que o Cebraspe cobra</div></div>
+        <div class="transf-item"><div class="transf-icon">&#10003;</div><div class="transf-texto">Entende o padrão da banca e aplica na prova</div></div>
+        <div class="transf-item"><div class="transf-icon">&#10003;</div><div class="transf-texto">Reconhece a pegadinha antes de marcar</div></div>
+        <div class="transf-item"><div class="transf-icon">&#10003;</div><div class="transf-texto">Responde com confiança e método</div></div>
+        <div class="transf-item"><div class="transf-icon">&#10003;</div><div class="transf-texto">Cruza o gabarito em LP e avança de fase</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 MECANISMO / O MAPA -->
+<section class="sec-mecanismo">
+  <div class="container">
+    <div class="tag">O método</div>
+    <h2 class="secao-titulo">Apresentando o MAPA:<br><em>Raciocínio Reverso da Banca</em></h2>
+    <div class="divisor-dourado"></div>
+
+    <div class="mecanismo-intro">
+      <div>
+        <p class="secao-desc" style="margin-bottom:20px;">
+          O MAPA de Português do CEBRASPE inverte a lógica de todo cursão. Em vez de estudar gramática e torcer pra aplicar na prova, você aprende <strong style="color:var(--azul-carvao);">como a banca constrói cada tipo de armadilha</strong> e passa a reconhecê-la antes de errar.
+        </p>
+        <p style="font-family:var(--serif-body); font-size:0.95rem; color:var(--cinza-erudito); line-height:1.8; margin-bottom:20px;">
+          A metodologia parte das <strong style="color:var(--azul-carvao);">questões reais da banca</strong> para ensinar a teoria, não o contrário. Cada módulo ensina um padrão de raciocínio, e não uma lista de regras soltas.
+        </p>
+        <p style="font-family:var(--serif-body); font-size:0.95rem; color:var(--cinza-erudito); line-height:1.8;">
+          O resultado: você olha para uma questão Cebraspe e <strong style="color:var(--azul-carvao);">já sabe o que a banca quer que você confunda</strong>. Isso muda tudo.
+        </p>
+      </div>
+      <div class="mecanismo-mockup">
+        <div style="position:relative; z-index:1; text-align:center;">
+          <svg viewBox="0 0 200 200" width="160" xmlns="http://www.w3.org/2000/svg" style="margin:0 auto 24px;">
+            <g opacity="0.15" fill="#FFF">
+              <circle cx="20" cy="20" r="3"/><circle cx="50" cy="20" r="3"/><circle cx="80" cy="20" r="3"/><circle cx="110" cy="20" r="3"/><circle cx="140" cy="20" r="3"/><circle cx="170" cy="20" r="3"/>
+              <circle cx="20" cy="50" r="3"/><circle cx="50" cy="50" r="3"/><circle cx="80" cy="50" r="3"/><circle cx="110" cy="50" r="3"/><circle cx="140" cy="50" r="3"/><circle cx="170" cy="50" r="3"/>
+              <circle cx="20" cy="80" r="3"/><circle cx="50" cy="80" r="3"/><circle cx="80" cy="80" r="3"/><circle cx="110" cy="80" r="3"/><circle cx="140" cy="80" r="3"/><circle cx="170" cy="80" r="3"/>
+              <circle cx="20" cy="110" r="3"/><circle cx="50" cy="110" r="3"/><circle cx="80" cy="110" r="3"/><circle cx="110" cy="110" r="3"/><circle cx="140" cy="110" r="3"/><circle cx="170" cy="110" r="3"/>
+              <circle cx="20" cy="140" r="3"/><circle cx="50" cy="140" r="3"/><circle cx="80" cy="140" r="3"/><circle cx="110" cy="140" r="3"/><circle cx="140" cy="140" r="3"/><circle cx="170" cy="140" r="3"/>
+              <circle cx="20" cy="170" r="3"/><circle cx="50" cy="170" r="3"/><circle cx="80" cy="170" r="3"/><circle cx="110" cy="170" r="3"/><circle cx="140" cy="170" r="3"/><circle cx="170" cy="170" r="3"/>
+            </g>
+            <polyline points="20,170 50,140 80,110 110,80 140,50 170,20" stroke="#C9963A" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="20" cy="170" r="7" fill="#C9963A"/>
+            <circle cx="170" cy="20" r="9" fill="#C9963A"/>
+            <circle cx="170" cy="20" r="15" fill="none" stroke="#C9963A" stroke-width="1.5" opacity="0.3"/>
+          </svg>
+          <div style="font-family:var(--serif-display); font-size:1.3rem; font-weight:700; color:var(--branco); margin-bottom:8px;">7 padrões de raciocínio</div>
+          <div style="font-family:var(--serif-body); font-size:0.88rem; color:var(--cinza-claro); line-height:1.6;">que o Cebraspe repete em<br>toda prova de Língua Portuguesa</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="comparativo-grid">
+      <div class="comparativo-col comparativo-cursao">
+        <div class="comparativo-header">Cursão genérico</div>
+        <div class="comparativo-item"><div class="comparativo-icon">&times;</div><div class="comparativo-texto">Parte da teoria e vai para a questão</div></div>
+        <div class="comparativo-item"><div class="comparativo-icon">&times;</div><div class="comparativo-texto">Ensina gramática para todas as bancas</div></div>
+        <div class="comparativo-item"><div class="comparativo-icon">&times;</div><div class="comparativo-texto">Cobre tudo, e você não sabe o que priorizar</div></div>
+        <div class="comparativo-item"><div class="comparativo-icon">&times;</div><div class="comparativo-texto">O aluno memoriza regra e esquece</div></div>
+      </div>
+      <div class="comparativo-col comparativo-mapa">
+        <div class="comparativo-header">MAPA</div>
+        <div class="comparativo-item"><div class="comparativo-icon">&#10003;</div><div class="comparativo-texto">Parte da questão real e extrai a teoria</div></div>
+        <div class="comparativo-item"><div class="comparativo-icon">&#10003;</div><div class="comparativo-texto">Ensina o raciocínio específico do Cebraspe</div></div>
+        <div class="comparativo-item"><div class="comparativo-icon">&#10003;</div><div class="comparativo-texto">Cobre só o que a banca cobra</div></div>
+        <div class="comparativo-item"><div class="comparativo-icon">&#10003;</div><div class="comparativo-texto">O aluno aprende a enxergar o padrão</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 MODULOS -->
+<section class="sec-modulos">
+  <div class="container" style="position:relative; z-index:1;">
+    <div class="text-center">
+      <div class="tag tag-dark">Tudo que entra no seu acesso</div>
+      <h2 class="secao-titulo" style="color:var(--branco);">7 módulos para decodificar<br>a <em>lógica da banca</em></h2>
+      <p class="secao-desc" style="color:var(--cinza-claro); margin: 0 auto 0;">Cada módulo ataca um padrão de raciocínio que o Cebraspe repete em toda prova. Videoaulas com a teoria extraída de questões reais, questões das provas mais recentes da banca e material de apoio completo em PDF.</p>
+    </div>
+
+    <div class="modulos-lista">
+      <div class="modulo-card">
+        <div class="modulo-num-col"><div class="modulo-num">01</div><div class="modulo-num-label">Módulo</div></div>
+        <div class="modulo-content">
+          <div class="modulo-titulo">Morfossintaxe</div>
+          <div class="modulo-desc">A banca disfarça a mesma regra com roupagem diferente. Você aprende a enxergar o padrão por trás de qualquer questão de classificação e para de cair nas trocas sutis que eliminam candidatos.</div>
+        </div>
+      </div>
+
+      <div class="modulo-card">
+        <div class="modulo-num-col"><div class="modulo-num">02</div><div class="modulo-num-label">Módulo</div></div>
+        <div class="modulo-content">
+          <div class="modulo-titulo">Pronomes</div>
+          <div class="modulo-desc">Substituição de termos é uma das questões que mais cai. Você entende a lógica de referência e coesão do CEBRASPE e passa a acertar essas questões com critério, no lugar de adivinhar.</div>
+        </div>
+      </div>
+
+      <div class="modulo-card">
+        <div class="modulo-num-col"><div class="modulo-num">03</div><div class="modulo-num-label">Módulo</div></div>
+        <div class="modulo-content">
+          <div class="modulo-titulo">Conjunções</div>
+          <div class="modulo-desc">Uma vírgula, um conectivo trocado e o sentido muda tudo. Você domina o valor semântico de cada conectivo e nunca mais erra questão de reescrita por não perceber a mudança de sentido.</div>
+        </div>
+      </div>
+
+      <div class="modulo-card">
+        <div class="modulo-num-col"><div class="modulo-num">04</div><div class="modulo-num-label">Módulo</div></div>
+        <div class="modulo-content">
+          <div class="modulo-titulo">Períodos</div>
+          <div class="modulo-desc">O CEBRASPE adora esconder o sentido real dentro de orações subordinadas. Você aprende a mapear a estrutura do período e entende exatamente o que cada oração está dizendo, mesmo nas frases mais longas e embaralhadas.</div>
+        </div>
+      </div>
+
+      <div class="modulo-card">
+        <div class="modulo-num-col"><div class="modulo-num">05</div><div class="modulo-num-label">Módulo</div></div>
+        <div class="modulo-content">
+          <div class="modulo-titulo">Concordância</div>
+          <div class="modulo-desc">Sujeito oculto, sujeito composto, inversão de ordem. O CEBRASPE usa tudo isso para confundir. Você aprende a encontrar o sujeito real em qualquer frase e aplica as regras de concordância com segurança total.</div>
+        </div>
+      </div>
+
+      <div class="modulo-card">
+        <div class="modulo-num-col"><div class="modulo-num">06</div><div class="modulo-num-label">Módulo</div></div>
+        <div class="modulo-content">
+          <div class="modulo-titulo">Regência e Crase</div>
+          <div class="modulo-desc">Regência é regra, e não intuição. Você entende a relação de dependência entre as palavras e decifra de vez quando usar ou não o acento grave, sem depender de decoreba.</div>
+        </div>
+      </div>
+
+      <div class="modulo-card">
+        <div class="modulo-num-col"><div class="modulo-num">07</div><div class="modulo-num-label">Módulo</div></div>
+        <div class="modulo-content">
+          <div class="modulo-titulo">Pontuação</div>
+          <div class="modulo-desc">Uma vírgula mal colocada muda o sentido da frase e o CEBRASPE sabe disso. Você aprende a usar a pontuação como ferramenta de interpretação e para de errar questões que parecem fáceis mas escondem armadilha.</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="text-align:center; margin-top:48px; position:relative; z-index:1;">
+      <a href="https://profclaudiakoz.com.br/launch-checkout/6838/personal-data" class="cta-btn checkout-link">QUERO OS 7 MÓDULOS</a>
+      <div class="cta-sub cta-sub-dark">Acesso imediato após a compra &middot; 6 meses de acesso</div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 DEPOIMENTOS -->
+<section class="sec-depoimentos">
+  <div class="container">
+    <div class="text-center">
+      <div class="tag">Resultados reais</div>
+      <h2 class="secao-titulo">De reprovar em Português<br>a cruzar o <em>gabarito da banca</em></h2>
+      <div class="divisor-dourado-center"></div>
+      <p class="secao-desc" style="margin: 0 auto 8px; text-align:center;">
+        Prints reais de alunas. Nome e número de telefone foram <strong style="color:var(--azul-carvao);">borrados para preservar a privacidade</strong> de cada uma.
+      </p>
+    </div>
+
+    <div class="depoimentos-grid">
+      <div class="depoimento-card">
+        <div class="depoimento-img-wrap">
+          <img src="img/depoimento-01.jpeg" alt="Depoimento: 12 de 15 questoes certas em Lingua Portuguesa no TJMS" class="depoimento-img">
+        </div>
+        <div class="depoimento-footer">
+          <div class="depoimento-resultado">12 de 15 questões certas em LP</div>
+          <div class="depoimento-contexto">Concurso TJMS &middot; Banca Cebraspe</div>
+        </div>
+      </div>
+
+      <div class="depoimento-card">
+        <div class="depoimento-img-wrap">
+          <img src="img/depoimento-02.jpeg" alt="Aluna agradecendo pelo material que ajudou a reavivar o Portugues" class="depoimento-img">
+          <div class="depoimento-blur-top"></div>
+        </div>
+        <div class="depoimento-footer">
+          <div class="depoimento-resultado">&ldquo;Me ajudou bastante a reavivar o Português&rdquo;</div>
+          <div class="depoimento-contexto">Aluna que retomou os estudos após 20 anos</div>
+        </div>
+      </div>
+
+      <div class="depoimento-card">
+        <div class="depoimento-img-wrap">
+          <img src="img/depoimento-03.jpeg" alt="Aluna recomendando o material apos comecar as aulas" class="depoimento-img">
+          <div class="depoimento-blur-top"></div>
+        </div>
+        <div class="depoimento-footer">
+          <div class="depoimento-resultado">&ldquo;Compre sem medo&rdquo;</div>
+          <div class="depoimento-contexto">Recomendação espontânea após a primeira aula</div>
+        </div>
+      </div>
+
+      <div class="depoimento-card">
+        <div class="depoimento-img-wrap">
+          <img src="img/depoimento-04.jpeg" alt="Aluna comparando com curso de R$ 1.700" class="depoimento-img">
+          <div class="depoimento-blur-top"></div>
+        </div>
+        <div class="depoimento-footer">
+          <div class="depoimento-resultado">&ldquo;Comprei um curso de R$ 1.700 e não chega nem perto&rdquo;</div>
+          <div class="depoimento-contexto">Comparação espontânea com concorrente</div>
+        </div>
+      </div>
+
+      <div class="depoimento-card">
+        <div class="depoimento-img-wrap">
+          <img src="img/depoimento-06.jpeg" alt="Aluna do CNU elogiando a didatica da professora" class="depoimento-img">
+          <div class="depoimento-blur-top"></div>
+        </div>
+        <div class="depoimento-footer">
+          <div class="depoimento-resultado">&ldquo;Estou amando as aulas e a didática da professora&rdquo;</div>
+          <div class="depoimento-contexto">Concurseira desde o CNU</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center; margin-top:48px;">
+      <a href="https://profclaudiakoz.com.br/launch-checkout/6838/personal-data" class="cta-btn checkout-link">QUERO ESSES RESULTADOS</a>
+      <div class="cta-sub cta-sub-light" style="margin-top:14px;">Acesso imediato &middot; Garantia de 7 dias</div>
+    </div>
+  </div>
+</section>
+
+<!-- 09 PROFESSORA -->
+<section class="sec-professora">
+  <div class="container">
+    <div class="professora-grid">
+      <div class="professora-foto">
+        <img src="img/prof-claudia.jpg" alt="Prof. Claudia Kozlowski" class="professora-foto-img">
+        <div class="professora-foto-borda"></div>
+      </div>
+      <div class="professora-bio">
+        <div class="tag tag-dark">Quem vai te ensinar a ler a banca</div>
+        <div class="professora-nome">Prof. Cláudia Kozlowski</div>
+        <div class="professora-titulo">Auditora Fiscal &middot; +20 anos ensinando Português para concursos</div>
+        <p class="professora-texto">
+          Sou <strong>Auditora Fiscal, aprovada em um dos concursos mais concorridos do país</strong>, e professora de Português para concursos públicos há mais de 20 anos.
+        </p>
+        <p class="professora-texto">
+          Nesse tempo, resolvi e dissequei milhares de questões do Cebraspe até isolar os padrões que se repetem e que a maioria dos candidatos nunca percebe. Desse trabalho nasceu o <strong>Método M.A.P.A.</strong>, focado exclusivamente no que a banca realmente cobra.
+        </p>
+        <p class="professora-texto">
+          Meu compromisso é direto: <strong>fazer você parar de temer Português e passar a pontuar com decisão</strong>, sabendo por que cada item é certo ou errado.
+        </p>
+        <div class="professora-stats">
+          <div><div class="prof-stat-valor">+20</div><div class="prof-stat-label">Anos de docência</div></div>
+          <div><div class="prof-stat-valor">100%</div><div class="prof-stat-label">Foco Cebraspe</div></div>
+          <div><div class="prof-stat-valor">7</div><div class="prof-stat-label">Módulos focados</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10.5 SUPORTE -->
+<section class="sec-suporte">
+  <div class="container">
+    <div class="text-center">
+      <div class="tag">Você não estuda sozinho</div>
+      <h2 class="secao-titulo">A dúvida que trava o seu estudo<br>morre no <em>mesmo dia</em></h2>
+      <div class="divisor-dourado-center"></div>
+      <p class="secao-desc" style="margin: 0 auto; text-align:center;">
+        Estudar sozinho tem um custo escondido: uma dúvida pequena para o seu ciclo por dias. Aqui você tem para quem perguntar.
+      </p>
+    </div>
+
+    <div class="suporte-grid">
+      <div class="suporte-card">
+        <div class="suporte-card-icone">01</div>
+        <div class="suporte-card-titulo">Grupo de suporte no WhatsApp</div>
+        <div class="suporte-card-texto">Travou numa questão, ficou entre certo e errado sem saber o porquê. Você pergunta no grupo e recebe resposta de quem entende a lógica da banca.</div>
+      </div>
+      <div class="suporte-card">
+        <div class="suporte-card-icone">02</div>
+        <div class="suporte-card-titulo">Convivência com quem estuda o mesmo</div>
+        <div class="suporte-card-texto">Você acompanha as dúvidas dos outros alunos e aprende com elas. Muita pegadinha da banca você entende vendo o erro de quem já passou por ela.</div>
+      </div>
+      <div class="suporte-card">
+        <div class="suporte-card-icone">03</div>
+        <div class="suporte-card-titulo">Acesso de onde você estiver</div>
+        <div class="suporte-card-texto">Plataforma no celular ou no notebook, com os PDFs para revisar em minutos. São 6 meses de acesso, tempo de sobra até a prova de 22 de novembro.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 OFERTA / PRECO -->
+<section class="sec-oferta" id="oferta">
+  <div class="container">
+    <div class="text-center">
+      <div class="tag">Investimento</div>
+      <h2 class="secao-titulo">Tudo isso por menos que<br>duas <em>inscrições de concurso</em></h2>
+      <div class="divisor-dourado-center"></div>
+    </div>
+
+    <div class="oferta-box">
+      <div class="oferta-header">
+        <div class="oferta-header-titulo">MAPA de Português do <em>CEBRASPE</em></div>
+        <div class="oferta-header-sub">Preparação de Língua Portuguesa para o TCDF e demais provas da banca</div>
+      </div>
+      <div class="oferta-body">
+        <div class="oferta-inclui">
+          <div class="oferta-inclui-titulo">O que está incluso:</div>
+          <div class="oferta-item"><span class="oferta-check">&#10003;</span> 7 módulos focados exclusivamente no CEBRASPE</div>
+          <div class="oferta-item"><span class="oferta-check">&#10003;</span> Videoaulas com teoria extraída de questões reais</div>
+          <div class="oferta-item"><span class="oferta-check">&#10003;</span> Material de apoio completo em PDF</div>
+          <div class="oferta-item"><span class="oferta-check">&#10003;</span> Questões das provas mais recentes da banca</div>
+          <div class="oferta-item"><span class="oferta-check">&#10003;</span> Acesso pelo celular ou notebook</div>
+          <div class="oferta-item"><span class="oferta-check">&#10003;</span> Grupo de suporte no WhatsApp</div>
+          <div class="oferta-item"><span class="oferta-check">&#10003;</span> Acesso imediato &middot; 6 meses de acesso</div>
+          <div class="oferta-item"><span class="oferta-check">&#10003;</span> Garantia incondicional de 7 dias</div>
+        </div>
+
+        <div class="oferta-preco-area">
+          <div class="oferta-de">Valor somado dos itens: R$ 800</div>
+          <div class="oferta-por-label">Você acessa tudo hoje por</div>
+          <div class="oferta-preco"><span>R$</span> 187</div>
+          <div class="oferta-parcelas">no PIX, ou 3x de R$ 68,70 no cartão</div>
+          <div class="oferta-pagamento-unico">Pagamento único &middot; Sem assinatura &middot; Sem renovação</div>
+        </div>
+
+        <a href="https://profclaudiakoz.com.br/launch-checkout/6838/personal-data" class="cta-btn cta-btn-large checkout-link" style="width:100%;">QUERO GARANTIR MEU ACESSO</a>
+        <div class="cta-sub cta-sub-light" style="margin-top:16px;">
+          Pagamento 100% seguro &middot; Acesso imediato &middot; Garantia de 7 dias
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 GARANTIA -->
+<section class="sec-garantia">
+  <div class="container">
+    <div class="garantia-box">
+      <div class="garantia-selo">
+        <div class="garantia-num">7</div>
+        <div class="garantia-dias">Dias de garantia</div>
+      </div>
+      <div>
+        <div class="garantia-titulo">Você tem uma semana pra decidir sem risco</div>
+        <div class="garantia-texto">
+          Entre, assista às primeiras aulas, use os PDFs. Se em 7 dias você sentir que o método não é pra você, por qualquer motivo, é só enviar um e-mail e devolvemos os R$ 187 integralmente. Sem formulário, sem pergunta, sem burocracia. O risco de testar fica todo comigo.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 FAQ -->
+<section class="sec-faq">
+  <div class="container">
+    <div class="text-center">
+      <div class="tag">Perguntas frequentes</div>
+      <h2 class="secao-titulo">As perguntas que todo<br>candidato faz antes de <em>entrar</em></h2>
+    </div>
+
+    <div class="faq-lista">
+      <div class="faq-item">
+        <div class="faq-pergunta" onclick="this.parentElement.classList.toggle('aberto')">
+          <div class="faq-pergunta-texto">O método serve para o concurso do TCDF?</div>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-resposta">
+          <div class="faq-resposta-inner">Serve. O TCDF é banca Cebraspe, e o curso é focado 100% na lógica dessa banca. Os sete padrões caem no Português do edital do TCDF como caem em qualquer prova Cebraspe dos últimos anos.</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-pergunta" onclick="this.parentElement.classList.toggle('aberto')">
+          <div class="faq-pergunta-texto">Já comprei cursão completo e não resolveu. Por que aqui seria diferente?</div>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-resposta">
+          <div class="faq-resposta-inner">Porque o cursão ensina gramática genérica, do começo ao fim, para qualquer prova. Aqui você treina só o que o Cebraspe cobra, do jeito que ele cobra, partindo das questões reais da banca. É a diferença entre saber a regra e saber onde a banca esconde a pegadinha. Uma aluna que tinha comprado um curso de R$ 1.700 disse que o MAPA passou muito à frente do que ela tinha visto.</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-pergunta" onclick="this.parentElement.classList.toggle('aberto')">
+          <div class="faq-pergunta-texto">Não tenho muito tempo para estudar. Funciona assim mesmo?</div>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-resposta">
+          <div class="faq-resposta-inner">Os módulos são objetivos e você assiste pelo celular, no transporte ou nos intervalos. Os PDFs servem para revisar em poucos minutos. Você encaixa o método no ritmo que tiver até 22 de novembro.</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-pergunta" onclick="this.parentElement.classList.toggle('aberto')">
+          <div class="faq-pergunta-texto">Sou iniciante em concurso. Consigo acompanhar?</div>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-resposta">
+          <div class="faq-resposta-inner">Consegue. O método parte do raciocínio, não de teoria avançada. Cada padrão é explicado do zero, a partir de questões reais da banca.</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-pergunta" onclick="this.parentElement.classList.toggle('aberto')">
+          <div class="faq-pergunta-texto">Tenho como tirar dúvida durante o estudo?</div>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-resposta">
+          <div class="faq-resposta-inner">Tem. Você entra no <strong>grupo de suporte no WhatsApp</strong> junto com os outros alunos. Travou numa questão ou ficou entre certo e errado sem entender o porquê, é só perguntar no grupo que você recebe resposta. Você não fica sozinho com a dúvida.</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-pergunta" onclick="this.parentElement.classList.toggle('aberto')">
+          <div class="faq-pergunta-texto">Por quanto tempo terei acesso ao curso?</div>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-resposta">
+          <div class="faq-resposta-inner">O acesso é de <strong>6 meses</strong> a partir da compra. Você assiste às videoaulas e baixa os PDFs quantas vezes quiser, no celular ou no computador. É tempo de sobra para concluir os sete módulos e revisar antes da prova.</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-pergunta" onclick="this.parentElement.classList.toggle('aberto')">
+          <div class="faq-pergunta-texto">E se eu não passar?</div>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-resposta">
+          <div class="faq-resposta-inner">Nenhum curso honesto garante aprovação, e este não promete isso. O que o método entrega é você parar de perder ponto em Português por não entender a banca. A aprovação depende do conjunto da sua preparação e da sua dedicação.</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-pergunta" onclick="this.parentElement.classList.toggle('aberto')">
+          <div class="faq-pergunta-texto">Serve para FCC, FGV ou Vunesp?</div>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-resposta">
+          <div class="faq-resposta-inner">Não. O método é específico para a lógica do Cebraspe. Para outras bancas, ele não é o mais indicado, porque cada banca tem a sua própria forma de cobrar.</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-pergunta" onclick="this.parentElement.classList.toggle('aberto')">
+          <div class="faq-pergunta-texto">Como recebo o acesso e posso parcelar?</div>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-resposta">
+          <div class="faq-resposta-inner">O acesso chega no seu e-mail assim que o pagamento é confirmado. O valor é R$ 187 no PIX (pagamento único) ou 3x de R$ 68,70 no cartão de crédito, processado de forma 100% segura.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 CTA FINAL -->
+<section class="sec-cta-final">
+  <div class="container">
+    <div class="cta-final-content">
+      <div class="tag tag-dark">O relógio já está correndo</div>
+      <h2 class="cta-final-titulo">
+        O edital do TCDF está aberto.<br>A prova é <em>22 de novembro.</em>
+      </h2>
+      <p class="cta-final-sub">
+        São 10 vagas de nível superior, salário inicial de R$ 14.990, e Português decidindo o certo e o errado em todos os blocos da objetiva. Você começa agora e ganha tempo para dominar os sete padrões que a banca repete, antes da prova.
+      </p>
+      <div class="cta-final-preco">R$ 187</div>
+      <div class="cta-final-detalhe">no PIX &middot; ou 3x de R$ 68,70 &middot; Garantia de 7 dias</div>
+      <a href="https://profclaudiakoz.com.br/launch-checkout/6838/personal-data" class="cta-btn cta-btn-large checkout-link">QUERO GARANTIR MEU ACESSO AO MAPA</a>
+      <div class="cta-sub cta-sub-dark" style="margin-top:16px;">7 módulos &middot; Grupo de suporte no WhatsApp &middot; 6 meses de acesso &middot; Risco zero</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div style="margin-bottom:16px;">
+      <svg viewBox="0 0 160 35" width="120" xmlns="http://www.w3.org/2000/svg" style="margin:0 auto;">
+        <g opacity="0.2" fill="#FFF"><circle cx="5" cy="5" r="1.2"/><circle cx="13" cy="5" r="1.2"/><circle cx="21" cy="5" r="1.2"/><circle cx="29" cy="5" r="1.2"/><circle cx="5" cy="13" r="1.2"/><circle cx="13" cy="13" r="1.2"/><circle cx="21" cy="13" r="1.2"/><circle cx="29" cy="13" r="1.2"/><circle cx="5" cy="21" r="1.2"/><circle cx="13" cy="21" r="1.2"/><circle cx="21" cy="21" r="1.2"/><circle cx="29" cy="21" r="1.2"/><circle cx="5" cy="29" r="1.2"/><circle cx="13" cy="29" r="1.2"/><circle cx="21" cy="29" r="1.2"/><circle cx="29" cy="29" r="1.2"/></g>
+        <polyline points="5,29 13,21 21,13 29,5" stroke="#C9963A" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+        <circle cx="5" cy="29" r="2" fill="#C9963A"/><circle cx="29" cy="5" r="2.5" fill="#C9963A"/>
+        <text x="38" y="20" font-family="Georgia,serif" font-size="16" font-weight="900" fill="#FFF" letter-spacing="1">MAPA</text>
+        <text x="38" y="30" font-family="Georgia,serif" font-size="5" fill="#A8B2BB" letter-spacing="1.5">PORTUGUES DO CEBRASPE</text>
+      </svg>
+    </div>
+    <div class="footer-texto">
+      MAPA de Português do CEBRASPE &middot; Prof. Cláudia Kozlowski<br>
+      Todos os direitos reservados &middot; 2026
+    </div>
+    <div class="footer-aviso">
+      Este produto não garante aprovação em concurso público. Os resultados dependem da dedicação individual de cada aluno. Os depoimentos apresentados são de alunas reais e refletem experiências individuais. Este site não é afiliado ao Cebraspe.
+    </div>
+  </div>
+</footer>
+
+<!-- UTM TRANSFER -->
+<script>
+(function () {
+  var UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+  var STORAGE_KEY = '__mapa_utms__';
+
+  function readUtmsFromUrl() {
+    var params = new URLSearchParams(window.location.search);
+    var found = {};
+    var hasAny = false;
+    UTM_KEYS.forEach(function (key) {
+      var value = params.get(key);
+      if (value !== null && value !== '') { found[key] = value; hasAny = true; }
+    });
+    return hasAny ? found : null;
+  }
+
+  function readUtmsFromStorage() {
+    try {
+      var raw = sessionStorage.getItem(STORAGE_KEY);
+      if (!raw) return null;
+      var parsed = JSON.parse(raw);
+      return parsed && typeof parsed === 'object' ? parsed : null;
+    } catch (e) { return null; }
+  }
+
+  function persistUtms(utms) {
+    try { sessionStorage.setItem(STORAGE_KEY, JSON.stringify(utms)); } catch (e) {}
+  }
+
+  function buildQuery(utms) {
+    return UTM_KEYS
+      .filter(function (k) { return utms[k] !== undefined && utms[k] !== null && utms[k] !== ''; })
+      .map(function (k) { return encodeURIComponent(k) + '=' + encodeURIComponent(utms[k]); })
+      .join('&');
+  }
+
+  function applyToLinks(utms) {
+    var query = buildQuery(utms);
+    if (!query) return;
+    var links = document.querySelectorAll('a.checkout-link, a[href*="profclaudiakoz.com.br/launch-checkout"]');
+    links.forEach(function (a) {
+      try {
+        var url = new URL(a.href, window.location.origin);
+        UTM_KEYS.forEach(function (k) {
+          if (utms[k] !== undefined && utms[k] !== null && utms[k] !== '') { url.searchParams.set(k, utms[k]); }
+        });
+        a.href = url.toString();
+      } catch (e) {
+        var sep = a.href.indexOf('?') === -1 ? '?' : '&';
+        a.href = a.href + sep + query;
+      }
+    });
+  }
+
+  var utms = readUtmsFromUrl() || readUtmsFromStorage();
+  if (!utms) return;
+  persistUtms(utms);
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function () { applyToLinks(utms); });
+  } else {
+    applyToLinks(utms);
+  }
+})();
+</script>
+
+</body>
+</html>
